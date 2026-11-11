@@ -39,4 +39,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url><loc>https://thingstodobelize.com/about/</loc><lastmod>2026-11-10</lastmod></url>
+  <url><loc>https://thingstodobelize.com/contact/</loc><lastmod>2026-11-10</lastmod></url>
+  <url><loc>https://thingstodobelize.com/privacy/</loc><lastmod>2026-11-10</lastmod></url>
 </urlset>
