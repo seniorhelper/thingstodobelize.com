@@ -392,6 +392,7 @@ footer a:hover{color:var(--mango)}
   .ad-h{flex-direction:column;text-align:center;align-items:flex-start}
   .foot-grid{grid-template-columns:1fr}
   .search-line{flex-direction:column}
+  .search-btn{padding:.85rem 1.4rem}
   .float-badge{display:none}
   .sv-visit{flex-direction:column;align-items:flex-start}
   .sv-visit .vcta{width:100%;text-align:center}
@@ -414,7 +415,7 @@ footer a:hover{color:var(--mango)}
 .src{font-size:.85rem;color:var(--ink-soft)}
 .src a{text-decoration:underline}
 .deep h3{font-size:1.5rem;margin:1.6rem 0 .6rem}
-.faq-item summary{list-style:none;padding:1.15rem 1.3rem;font-family:'Inter',system-ui,sans-serif;font-weight:600;font-size:1.12rem;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem}
+.faq-item summary{list-style:none;padding:1.15rem 1.3rem;font-family:'Inter',system-ui,sans-serif;font-weight:600;font-size:1.12rem;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem}
 .faq-item summary::-webkit-details-marker{display:none}
 .faq-item summary::after{content:"+";font-family:'Outfit';font-size:1.5rem;color:var(--coral)}
 .faq-item[open] summary::after{content:"\2212"}
@@ -444,6 +445,7 @@ footer a:hover{color:var(--mango)}
 .heart-line a:hover{color:#fff;text-decoration:underline}
 .heart{display:inline-block;width:16px;height:16px;color:#E11D48;animation:beat 1.3s infinite}
 @keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.18)}60%{transform:scale(1)}}
+@media (max-width:680px){.heart-line{text-align:left;padding-left:22px}}
 @media (prefers-reduced-motion:reduce){.heart{animation:none}}
 </style>
 </head>
@@ -1010,7 +1012,7 @@ ACTIVITIES.filter(a=>a.more).forEach((a,i)=>{
   card.dataset.saveId=a.sid; card.dataset.saveName=a.n; card.dataset.saveArea=a.w; card.dataset.saveType=a.t; card.dataset.saveUrl=a.url;
   const photo = a.img
     ? `<img src="${a.img}" alt="${a.n} in Belize" loading="lazy">`
-    : `<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Inter',system-ui,sans-serif;font-weight:900;font-size:1.1rem;text-align:center;padding:1rem;">${a.n.split(' ').slice(0,3).join(' ')}</div>`;
+    : `<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Inter',system-ui,sans-serif;font-weight:900;font-size:1.1rem;text-align:center;padding:1rem;">${a.n}</div>`;
   card.innerHTML = `
     <div class="ph"><div class="num">${i+11}</div>${photo}<span class="where">${a.w}</span></div>
     <div class="body">
