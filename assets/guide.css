@@ -81,3 +81,4 @@ footer a:hover{color:var(--mango)}
 .tool .big{font-size:1.5rem;font-weight:800;color:var(--reef-deep)}
 .tool table{min-width:0}
 @media(max-width:560px){.tool .row{grid-template-columns:1fr}}
+.logo b,.eyebrow,.vf dt{color:#c23a1b}footer .flogo b,footer .logo b{color:var(--coral)}.planner .eyebrow,.hero .eyebrow{color:var(--mango)}.art .back{background:#c23a1b}.sv-visit{margin-left:0;margin-right:0}.sv-visit dd{margin-left:0}main p a,.art p a,.art li a,.sec p a,.sec li a,.crumbs a,.updated a,p>a:not([class]){text-decoration:underline}
